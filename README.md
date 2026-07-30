@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi 👋, I'm Hafeez Ahmad (Web Developer)
 
-<!--
-**HafeezAhmad8/hafeezahmad8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am **Hafeez Ahmad**, a passionate and professional **Web Developer** dedicated to building clean, scalable, and high-performance web applications. 
 
-Here are some ideas to get you started:
+With experience in modern web technologies, I love transforming complex ideas into user-friendly digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About Me
+- 🌐 **Name:** Hafeez Ahmad
+- 💻 **Profession:** Web Developer / Software Engineer
+- ⚡ **Specialization:** Front-end & Back-end Web Development
+- 🔭 **Current Focus:** Building responsive web applications and open-source projects
+
+---
+
+### 🛠️ Tech Stack & Skills
+- **Languages:** HTML5, CSS3, JavaScript (ES6+)
+- **Frameworks & Libraries:** React.js, Node.js
+- **Tools & Platforms:** Git, GitHub, VS Code
+
+---
+
+### 📬 Connect with Me
+- 💼 **LinkedIn:** https://www.linkedin.com/in/hafeez-ahmad-7bab333bb
+- ✉️ **Email:** codewithhafeez@gmail.com
+
+---
+*This profile belongs to Hafeez Ahmad, Web Developer.*
