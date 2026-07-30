@@ -1,29 +1,33 @@
-# Hi 👋, I'm Hafeez Ahmad (Web Developer)
+# Hi 👋, I'm Hafeez Ahmad
 
-I am **Hafeez Ahmad**, a passionate and professional **Web Developer** dedicated to building clean, scalable, and high-performance web applications. 
+## 🚀 Full Stack Web Developer
 
-With experience in modern web technologies, I love transforming complex ideas into user-friendly digital solutions.
-
----
-
-### 🚀 About Me
-- 🌐 **Name:** Hafeez Ahmad
-- 💻 **Profession:** Web Developer / Software Engineer
-- ⚡ **Specialization:** Front-end & Back-end Web Development
-- 🔭 **Current Focus:** Building responsive web applications and open-source projects
+I am **Hafeez Ahmad**, a passionate **Full Stack Web Developer** focused on building modern, scalable, and high-performance web applications. I enjoy creating clean, responsive, and user-friendly digital experiences while continuously learning new technologies.
 
 ---
 
-### 🛠️ Tech Stack & Skills
-- **Languages:** HTML5, CSS3, JavaScript (ES6+)
-- **Frameworks & Libraries:** React.js, Node.js
-- **Tools & Platforms:** Git, GitHub, VS Code
+## 🚀 About Me
+- 👨‍💻 Name: Hafeez Ahmad
+- 💼 Role: Full Stack Web Developer
+- 🌱 Currently Learning: Advanced Full Stack Development
+- 🔭 Current Focus: Building modern web applications & open-source projects
+- ⚡ Passion: Clean Code, Problem Solving & Continuous Learning
 
 ---
 
-### 📬 Connect with Me
-- 💼 **LinkedIn:** https://www.linkedin.com/in/hafeez-ahmad-7bab333bb
-- ✉️ **Email:** codewithhafeez@gmail.com
+## 🛠️ Tech Stack
+- 🌐 HTML5, CSS3, JavaScript (ES6+)
+- ⚛️ React.js
+- 🟢 Node.js
+- 🔧 Git & GitHub
+- 💻 Visual Studio Code
 
 ---
-*This profile belongs to Hafeez Ahmad, Web Developer.*
+
+## 📫 Connect With Me
+- 💼 LinkedIn: https://www.linkedin.com/in/hafeez-ahmad-7bab333bb
+- 📧 Email: codewithhafeez@gmail.com
+
+---
+
+⭐ **"Building modern web applications, one project at a time."**
